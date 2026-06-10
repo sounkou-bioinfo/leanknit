@@ -1,0 +1,11 @@
+^README\.Rmd$
+^README\.html$
+^LICENSE\.md$
+^\.Rproj\.user$
+^leanknit\.Rcheck$
+^leanknit.*tar\.gz$
+^Makefile$
+^\.github$
+^\.gitignore$
+^cran-comments\.md$
+^inst/lean/\.lake$

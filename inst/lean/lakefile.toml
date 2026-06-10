@@ -1,0 +1,6 @@
+name = "LeanknitDemo"
+version = "0.1.0"
+defaultTargets = ["LeanknitDemo"]
+
+[[lean_lib]]
+name = "LeanknitDemo"
